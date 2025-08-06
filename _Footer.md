@@ -1,0 +1,1 @@
+_Developed by [Fatfish Lab](https://fatfi.sh/discover) and [Bubblebird Studio](https://bubblebirdstudio.com/)_
