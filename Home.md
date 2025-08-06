@@ -24,9 +24,9 @@ In order to use Steamboard, you need:
     3. Create a new Financial API Group (fig. 1)
     4. Copy the API Key and enter it Steamboard's text field. Your key will be encrypted (AES-256-GCM) using a randomly generated password stored in your OS's keyring service, preventing you to re-entering your key each time you open the app while keeping it securely saved on your computer
 
-<img width="267" height="150" alt="image" src="https://github.com/user-attachments/assets/e787639c-50f0-47f1-8c59-83d560d075d0" />
-
 _fig 1_
+
+<img width="267" height="150" alt="image" src="https://github.com/user-attachments/assets/e787639c-50f0-47f1-8c59-83d560d075d0" />
 
 
 
@@ -43,8 +43,9 @@ The app has three main tabs:
 
 Each of these tabs take into account the select time range selected in the dropdown menu (fig. 2)
 
+_fig. 2_
 
 <img width="238" height="315" alt="image" src="https://github.com/user-attachments/assets/c5c9f4e7-71eb-4703-8935-51aaa8e8c94c" />
 
-_fig. 2_
+
 
