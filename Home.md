@@ -1,9 +1,9 @@
 <img width="759" height="214" alt="image" src="https://github.com/user-attachments/assets/57bd9abf-9979-4c83-b5aa-79553830dc4b" />
 
+[Steamboard](https://steamboard.app/) is a free & open source app for game developers that downloads Steam financial data locally & privately. Visualize revenues and units sold with pretty dashboards. Receive sales notifications in real-time on your computer.
 
 
-Welcome! This Wiki page will help you install, setup and use Steamboard.
-
+This Wiki page will help you install, setup and use Steamboard.
 
 
 ## Prerequisites
