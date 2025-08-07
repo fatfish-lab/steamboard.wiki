@@ -5,6 +5,8 @@
 
 This Wiki page will help you install, setup and use Steamboard.
 
+[Are you looking for support ?](https://steamboard.app#support)
+
 
 ## Prerequisites
 
