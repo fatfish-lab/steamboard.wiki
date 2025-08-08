@@ -21,7 +21,7 @@ In order to use Steamboard, you need:
 2. On the first run of the app, your will be asked to enter your Steam Financial API Key.
 
 
-### How to option a Steam Financial API Key
+### How to obtain a Steam Financial API Key
 
 1. Connect to your [Steamworks partner dashboard](https://partner.steamgames.com/)
 2. In the menu, under "Users & Permissions" go to the [Manage Groups](https://partner.steamgames.com/pub/groups/) page
