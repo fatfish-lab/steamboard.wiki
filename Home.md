@@ -17,7 +17,7 @@ In order to use Steamboard, you need:
 
 ## Getting started
 
-1. Download & install Steamboard ([Steam](https://store.steampowered.com/app/3902810/Steamboard/), [App Store](https://github.com/fatfish-lab/steamboard-private/blob/main), [GitHub](https://github.com/fatfish-lab/steamboard/releases))
+1. Download & install Steamboard ([Steam](https://store.steampowered.com/app/3902810/Steamboard/), [App Store](https://apps.apple.com/us/app/steamboard/id6749637747), [GitHub](https://github.com/fatfish-lab/steamboard/releases))
 2. On the first run of the app, your will be asked to enter your Steam Financial API Key.
 
 
